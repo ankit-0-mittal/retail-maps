@@ -1,0 +1,248 @@
+:root {
+  font-family: "Segoe UI", sans-serif;
+  color: #112027;
+  background: linear-gradient(180deg, #f3efe6 0%, #fffaf2 45%, #f8fbfd 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 28px;
+  background: rgba(255, 251, 245, 0.95);
+  border-right: 1px solid rgba(17, 32, 39, 0.08);
+}
+
+.sidebar h1 {
+  margin: 4px 0 10px;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.sidebar label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.sidebar select,
+.secondary-button {
+  border: 1px solid rgba(17, 32, 39, 0.15);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: white;
+}
+
+.secondary-button {
+  cursor: pointer;
+}
+
+.map-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+}
+
+.map-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 14px 45px rgba(17, 32, 39, 0.08);
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.map-frame {
+  position: relative;
+  flex: 1;
+  min-height: 640px;
+  overflow: hidden;
+  border-radius: 24px;
+  box-shadow: 0 20px 55px rgba(17, 32, 39, 0.18);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #b45309;
+}
+
+.muted {
+  color: #4b5f68;
+}
+
+.pill {
+  border-radius: 999px;
+  padding: 6px 12px;
+  background: #fff7ed;
+  color: #9a3412;
+}
+
+.overlay-card {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  max-width: 360px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 24px rgba(17, 32, 39, 0.15);
+}
+
+.error-card {
+  color: #b91c1c;
+}
+
+.info-window {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  min-width: 240px;
+  max-width: 300px;
+}
+
+.info-window-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 3px solid #0f766e;
+}
+
+.info-window-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.info-window-initial {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+
+.info-window-title {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.info-window-title strong {
+  font-size: 1.1rem;
+  line-height: 1.2;
+}
+
+.info-window-code {
+  font-size: 0.75rem;
+  color: #6b7280;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.info-window-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.info-window-address {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #374151;
+  line-height: 1.4;
+}
+
+.info-window-city {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.info-window-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.info-window-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.info-window-tag--muted {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.fullscreen-message {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+}
+
+@media (max-width: 960px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: 0;
+    border-bottom: 1px solid rgba(17, 32, 39, 0.08);
+  }
+
+  .map-frame {
+    min-height: 70vh;
+  }
+}
